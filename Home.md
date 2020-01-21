@@ -15,6 +15,9 @@ Other articles not discussed in mainstream ML:
 
 * [Links to papers and code on various transformers by HuggingFace](https://github.com/huggingface/transformers)
 
-#### Geometric deep learning
+### Geometric deep learning
 * [Good list of resources](http://geometricdeeplearning.com/)
 * [Deep Convolutional Networks on Graph-Structured Data](https://arxiv.org/abs/1506.05163)
+
+### Applied Stochastic Differential Equations
+* [PDF file](https://users.aalto.fi/~ssarkka/course_s2012/pdf/sde_course_booklet_2012.pdf)
