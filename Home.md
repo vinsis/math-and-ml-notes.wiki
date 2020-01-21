@@ -21,3 +21,7 @@ Other articles not discussed in mainstream ML:
 
 ### Applied Stochastic Differential Equations
 * [PDF file](https://users.aalto.fi/~ssarkka/course_s2012/pdf/sde_course_booklet_2012.pdf)
+
+### Bayesian Models of Cognition
+* [A rational analysis of rule-based concept learning](https://web.mit.edu/cocosci/Papers/RRfinal3.pdf)
+* [Learning  overhypotheses  with  hierarchical  Bayesian  models](https://sci-hub.tw/https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1467-7687.2007.00585.x)
