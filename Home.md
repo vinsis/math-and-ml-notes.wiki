@@ -11,6 +11,10 @@ Other articles not discussed in mainstream ML:
 
 ---
 
-Reference only
+### Reference only
 
 * [Links to papers and code on various transformers by HuggingFace](https://github.com/huggingface/transformers)
+
+#### Geometric deep learning
+* [Good list of resources](http://geometricdeeplearning.com/)
+* [Deep Convolutional Networks on Graph-Structured Data](https://arxiv.org/abs/1506.05163)
