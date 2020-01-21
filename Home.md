@@ -7,3 +7,9 @@ Other articles not discussed in mainstream ML:
 * [Bayesian Committee Machine](https://www.dbs.ifi.lmu.de/~tresp/papers/bcm6.pdf)
 * [Predictive State Representations: A New Theory for Modeling Dynamical Systems](http://web.eecs.umich.edu/~baveja/Papers/uai2004psr.pdf)
 * [Learning by transduction](http://www1.cs.columbia.edu/~dplewis/candidacy/gammerman98learning.pdf)
+
+---
+
+Reference only
+
+* [Links to papers and code on various transformers by HuggingFace](https://github.com/huggingface/transformers)
