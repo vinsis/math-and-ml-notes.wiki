@@ -11,9 +11,14 @@ Other articles not discussed in mainstream ML:
 
 ---
 
-### Reference only
+## Reference only
 
+### Transformers
 * [Links to papers and code on various transformers by HuggingFace](https://github.com/huggingface/transformers)
+
+### Probabilistic Programming Languages
+* [An introduction to probabilistic programming](https://arxiv.org/abs/1809.10756)
+* (a more approachable resource) [Automating Inference, Learning, and Designusing Probabilistic Programming](http://www.robots.ox.ac.uk/~twgr/assets/pdf/rainforth2017thesis.pdf)
 
 ### Geometric deep learning
 * [Good list of resources](http://geometricdeeplearning.com/)
