@@ -35,6 +35,12 @@ Misc
 * [A rational analysis of rule-based concept learning](https://web.mit.edu/cocosci/Papers/RRfinal3.pdf)
 * [Learning  overhypotheses  with  hierarchical  Bayesian  models](https://sci-hub.tw/https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1467-7687.2007.00585.x)
 
+### Important tricks used in recent papers
+* [Noise contrastive estimation](http://proceedings.mlr.press/v9/gutmann10a/gutmann10a.pdf)
+* [Notes on noise contrastive estimation and negative sampling](https://arxiv.org/pdf/1410.8251v1.pdf)
+* [Density ratio trick](http://blog.shakirm.com/2018/01/machine-learning-trick-of-the-day-7-density-ratio-trick/)
+* [Density-ratio matching under the Bregman divergence: a unified framework of density-ratio estimation](https://www.ism.ac.jp/editsec/aism/pdf/10463_2011_Article_343.pdf)
+
 ---
 
 ### NIPS 2019 papers
