@@ -48,3 +48,5 @@ Misc
 * [Putting an end to end-to-end: Gradient-Isolated Learning of Representations](http://papers.nips.cc/paper/8568-putting-an-end-to-end-to-end-gradient-isolated-learning-of-representations.pdf)
 * [Brain-Like Object Recognition with High-Performing Shallow Recurrent ANNs](http://papers.nips.cc/paper/9441-brain-like-object-recognition-with-high-performing-shallow-recurrent-anns.pdf)
 * [Legendre Memory Units: Continuous-Time Representation in Recurrent Neural Networks](https://papers.nips.cc/paper/9689-legendre-memory-units-continuous-time-representation-in-recurrent-neural-networks.pdf)
+* [Probabilistic Matrix Factorization for Automated Machine Learning.pdf](https://papers.nips.cc/paper/7595-probabilistic-matrix-factorization-for-automated-machine-learning.pdf)
+* [Estimators for Multivariate Information Measuresin General Probability Spaces](https://papers.nips.cc/paper/8084-estimators-for-multivariate-information-measures-in-general-probability-spaces.pdf)
