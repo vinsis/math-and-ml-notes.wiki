@@ -50,3 +50,9 @@ Misc
 * [Legendre Memory Units: Continuous-Time Representation in Recurrent Neural Networks](https://papers.nips.cc/paper/9689-legendre-memory-units-continuous-time-representation-in-recurrent-neural-networks.pdf)
 * [Probabilistic Matrix Factorization for Automated Machine Learning.pdf](https://papers.nips.cc/paper/7595-probabilistic-matrix-factorization-for-automated-machine-learning.pdf)
 * [Estimators for Multivariate Information Measuresin General Probability Spaces](https://papers.nips.cc/paper/8084-estimators-for-multivariate-information-measures-in-general-probability-spaces.pdf)
+
+---
+
+### Other papers worth reading
+
+* [Bayesian Deep Learning and a Probabilistic Perspective of Generalization](https://arxiv.org/pdf/2002.08791.pdf)
