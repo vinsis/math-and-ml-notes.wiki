@@ -55,6 +55,8 @@ Misc
 * [Learning Conditional Deformable Templates with Convolutional Networks](https://papers.nips.cc/paper/8368-learning-conditional-deformable-templates-with-convolutional-networks.pdf)
 * [SGD on Neural Networks Learns Functions of Increasing Complexity](https://papers.nips.cc/paper/8609-sgd-on-neural-networks-learns-functions-of-increasing-complexity.pdf)
 * [Full-Gradient Representation for Neural Network Visualization](https://papers.nips.cc/paper/8666-full-gradient-representation-for-neural-network-visualization.pdf)
+* [Understanding and Improving Layer Normalization](https://papers.nips.cc/paper/8689-understanding-and-improving-layer-normalization.pdf)
+* [Neural Similarity Learning](https://papers.nips.cc/paper/8747-neural-similarity-learning.pdf)
 
 ---
 
