@@ -49,7 +49,12 @@ Misc
 * [Brain-Like Object Recognition with High-Performing Shallow Recurrent ANNs](http://papers.nips.cc/paper/9441-brain-like-object-recognition-with-high-performing-shallow-recurrent-anns.pdf)
 * [Legendre Memory Units: Continuous-Time Representation in Recurrent Neural Networks](https://papers.nips.cc/paper/9689-legendre-memory-units-continuous-time-representation-in-recurrent-neural-networks.pdf)
 * [Probabilistic Matrix Factorization for Automated Machine Learning.pdf](https://papers.nips.cc/paper/7595-probabilistic-matrix-factorization-for-automated-machine-learning.pdf)
-* [Estimators for Multivariate Information Measuresin General Probability Spaces](https://papers.nips.cc/paper/8084-estimators-for-multivariate-information-measures-in-general-probability-spaces.pdf)
+* [Estimators for Multivariate Information Measures in General Probability Spaces](https://papers.nips.cc/paper/8084-estimators-for-multivariate-information-measures-in-general-probability-spaces.pdf)
+* [Generalized Sliced Wasserstein Distances](https://papers.nips.cc/paper/8319-generalized-sliced-wasserstein-distances.pdf)
+* [Deep ReLU Networks Have Surprisingly Few Activation Patterns](https://papers.nips.cc/paper/8328-deep-relu-networks-have-surprisingly-few-activation-patterns.pdf)
+* [Learning Conditional Deformable Templates with Convolutional Networks](https://papers.nips.cc/paper/8368-learning-conditional-deformable-templates-with-convolutional-networks.pdf)
+* [SGD on Neural Networks Learns Functions of Increasing Complexity](https://papers.nips.cc/paper/8609-sgd-on-neural-networks-learns-functions-of-increasing-complexity.pdf)
+* [Full-Gradient Representation for Neural Network Visualization](https://papers.nips.cc/paper/8666-full-gradient-representation-for-neural-network-visualization.pdf)
 
 ---
 
