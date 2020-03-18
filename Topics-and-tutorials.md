@@ -1,0 +1,1 @@
+- [Humble Gumbel](https://github.com/mrahtz/humble-gumbel/blob/master/gumbel.ipynb)
