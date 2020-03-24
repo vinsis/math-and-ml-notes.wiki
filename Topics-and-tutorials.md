@@ -1,1 +1,2 @@
 - [Humble Gumbel](https://github.com/mrahtz/humble-gumbel/blob/master/gumbel.ipynb)
+- [LIPS on Gumbel distribution](https://lips.cs.princeton.edu/the-gumbel-max-trick-for-discrete-distributions/)
