@@ -57,6 +57,8 @@ Misc
 * [Full-Gradient Representation for Neural Network Visualization](https://papers.nips.cc/paper/8666-full-gradient-representation-for-neural-network-visualization.pdf)
 * [Understanding and Improving Layer Normalization](https://papers.nips.cc/paper/8689-understanding-and-improving-layer-normalization.pdf)
 * [Neural Similarity Learning](https://papers.nips.cc/paper/8747-neural-similarity-learning.pdf)
+* [A Primal-Dual Constraint for Deep Learning with Constraints](https://papers.nips.cc/paper/9385-a-primal-dual-formulation-for-deep-learning-with-constraints.pdf)
+* [Integer Discrete Flows and Lossless Compression](https://papers.nips.cc/paper/9383-integer-discrete-flows-and-lossless-compression.pdf)
 
 ---
 
