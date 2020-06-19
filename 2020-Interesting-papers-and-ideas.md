@@ -1,5 +1,6 @@
 ### Learning To Classify Images Without Labels
 * [PDF](https://arxiv.org/abs/2005.12320)
+* [My implementation of the core idea](https://github.com/vinsis/math-and-ml-notes/blob/master/notes/classify_without_labels.md)
 * __Core idea__: Learn (or use pre-trained model) unsupervised representations. Then use k-means to cluster images. For each image, take nearest `n`(=5ish) neighbors and train a model to classify. You want to maximize dot product of softmax out + entropy of label predictions.
 
 ### Rethinking the Truly Unsupervised Image-to-Image Translation
