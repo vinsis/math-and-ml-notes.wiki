@@ -9,4 +9,4 @@
 ### Bootstrap Your Own Latent A New Approach to Self-Supervised Learning
 * [PDF](https://arxiv.org/pdf/2006.07733.pdf)
   - [Built on this paper - Mean teachers are better role models: Weight-averaged consistency targets improve semi-supervised deep learning results](https://arxiv.org/pdf/1703.01780.pdf)
-* Thoughts: interesting idea but a long road to it being applied for non-research use.
+* __Thoughts__: interesting idea but a long road to it being applied for non-research use.
