@@ -17,6 +17,13 @@ Misc
 
 ## Reference only
 
+### Fourier Transforms in Neural Networks
+- [NeRF](https://www.matthewtancik.com/nerf)
+- [Fourier Features Let Networks Learn High Frequency Functions in Low Dimensional Domains](https://people.eecs.berkeley.edu/%7Ebmild/fourfeat/)
+Some background work:
+  - [Neural Tangent Kernels Blog Post](https://rajatvd.github.io/NTK/)
+  - [Neural Tangent Kernels main paper](https://arxiv.org/pdf/1806.07572.pdf)
+
 ### Transformers
 * [Links to papers and code on various transformers by HuggingFace](https://github.com/huggingface/transformers)
 
